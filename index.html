@@ -21,7 +21,7 @@ a{color:var(--ink);text-underline-offset:3px}
 nav{position:sticky;top:0;z-index:10;background:rgba(244,246,245,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
 .logo{display:flex;align-items:center;gap:10px;font:700 22px/1 var(--display);letter-spacing:-.03em;color:var(--ink);text-decoration:none}
-.logo img{width:30px;height:30px}
+.logo img{width:36px;height:36px;border-radius:9px;display:block}
 nav a.link{font-size:14px;text-decoration:none}
 nav a.link:hover{text-decoration:underline}
 .btn{display:inline-flex;align-items:center;min-height:48px;background:linear-gradient(var(--lime),var(--lime)) left/0% 100% no-repeat,var(--ink);color:#fff;text-decoration:none;font:600 17px/1 var(--body);padding:0 24px;border-radius:12px;transition:background-size 400ms var(--ease),color 200ms ease,transform 100ms ease-out}
@@ -77,7 +77,7 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--mute)}
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="logo" href="#top"><img src="assets/fillframe-mark-animated.svg" alt="" width="30" height="30">Fillframe</a>
+  <a class="logo" href="#top"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/fillframe-avatar-512.png"><img src="assets/fillframe-avatar-animated.gif" alt="" width="36" height="36"></picture>Fillframe</a>
   <a class="link" href="mailto:fillframe.hello@gmail.com?subject=Check%20my%20website">Email me</a>
 </div></nav>
 <main id="top">
