@@ -8,11 +8,12 @@
 <link rel="canonical" href="https://kkling00.github.io/fillframe/">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <meta name="theme-color" content="#10201f">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Fillframe","url":"https://kkling00.github.io/fillframe/","email":"fillframe.hello@gmail.com","description":"Website checks and fixes for Google and AI search, for small businesses.","priceRange":"US$99 to US$349"}</script>
+<meta property="og:type" content="website"><meta property="og:site_name" content="Fillframe"><meta property="og:title" content="Fillframe: SEO and AI search for small businesses"><meta property="og:description" content="Fillframe checks why your website is hard to find in Google and AI search, then writes the fixes. Fixed prices from US$99. No ranking promises."><meta property="og:url" content="https://kkling00.github.io/fillframe/"><meta property="og:image" content="https://kkling00.github.io/fillframe/assets/fillframe-avatar-512.png"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Fillframe","url":"https://kkling00.github.io/fillframe/","email":"fillframe.hello@gmail.com","description":"Website checks and fixes for Google and AI search, for small businesses.","priceRange":"US$99 to US$349","logo":"https://kkling00.github.io/fillframe/assets/fillframe-avatar-512.png"}</script>
 <style>
 @font-face{font-family:"Bricolage Grotesque";src:url("fonts/BricolageGrotesque.ttf") format("truetype");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url("fonts/HankenGrotesk.ttf") format("truetype");font-weight:100 900;font-display:swap}
-:root{--ink:#10201f;--mute:#52625c;--paper:#f4f6f5;--gray:#fff;--line:rgba(16,32,27,.14);--blue:#10201f;--blue-h:#10201f;--lime:#c6f432;--ease:cubic-bezier(.32,.72,0,1);--display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;--body:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif}
+:root{--ink:#10201f;--mute:#52625c;--paper:#f4f6f5;--gray:#fff;--line:rgba(16,32,27,.14);--lime:#c6f432;--ease:cubic-bezier(.32,.72,0,1);--display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;--body:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font:17px/1.55 var(--body);color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
@@ -22,7 +23,7 @@ nav{position:sticky;top:0;z-index:10;background:rgba(244,246,245,.8);backdrop-fi
 nav .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
 .logo{display:flex;align-items:center;gap:10px;font:700 22px/1 var(--display);letter-spacing:-.03em;color:var(--ink);text-decoration:none}
 .logo img{width:36px;height:36px;border-radius:9px;display:block}
-nav a.link{font-size:14px;text-decoration:none}
+nav a.link{font-size:14px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
 nav a.link:hover{text-decoration:underline}
 .btn{display:inline-flex;align-items:center;min-height:48px;background:linear-gradient(var(--lime),var(--lime)) left/0% 100% no-repeat,var(--ink);color:#fff;text-decoration:none;font:600 17px/1 var(--body);padding:0 24px;border-radius:12px;transition:background-size 400ms var(--ease),color 200ms ease,transform 100ms ease-out}
 .btn:hover{background-size:100% 100%;color:var(--ink)}
@@ -103,15 +104,15 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--mute)}
         <button type="button" aria-pressed="false" data-k="aeo">AEO</button>
         <button type="button" aria-pressed="false" data-k="geo">GEO</button>
       </div>
-      <p class="what swap" id="what"></p>
+      <p class="what swap" id="what">SEO decides how your page looks in a list of search results.</p>
       <div class="seg" id="ba" role="group" aria-label="Compare an example">
         <span class="thumb" aria-hidden="true"></span>
-        <button type="button" aria-pressed="true" data-v="0"></button>
-        <button type="button" aria-pressed="false" data-v="1"></button>
+        <button type="button" aria-pressed="true" data-v="0">Without a description</button>
+        <button type="button" aria-pressed="false" data-v="1">With one written</button>
       </div>
-      <div class="stage swap" id="stage" aria-live="polite"></div>
+      <div class="stage swap" id="stage" aria-live="polite"><div class="url">example-bakery.com</div><div class="rtitle">Home</div><div class="desc">Skip to content. Menu. Home. About. Gallery. Cart (0). Welcome to our website. Click here to read more about</div></div>
     </div>
-    <p class="note swap" id="note"></p>
+    <p class="note swap" id="note">An example, not a client. Google decides what to show and may write its own snippet, but a clear title and description give it better material.</p>
   </div>
 
   <section><div class="wrap">

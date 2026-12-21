@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://kkling00.github.io/fillframe/sitemap.xml
